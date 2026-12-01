@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">IntentLab</string>
+
+    <!-- 实验一 -->
+    <string name="status_empty">暂无图片</string>
+    <string name="status_selected">已选图片</string>
+    <string name="pick_image">选择图片</string>
+    <string name="pick_again">重新选择</string>
+    <string name="hint_pick">点击下方按钮选择一张图片</string>
+    <string name="cd_selected_image">已选图片预览</string>
+    <string name="msg_pick_cancel">未选择图片</string>
+
+    <!-- 实验二 -->
+    <string name="sms_body">你好，这是一条来自 Intent 实验的短信。</string>
+    <string name="email_subject">Intent 实验邮件</string>
+    <string name="email_body">老师您好，这是使用隐式 Intent 预填的邮件正文。</string>
+    <string name="share_subject">Intent 实验分享</string>
+    <string name="share_text">我正在做 Android Intent 实验，这条文字通过 ACTION_SEND 分享。</string>
+    <string name="share_chooser">分享到</string>
+    <string name="msg_no_app">设备上没有可处理该操作的应用</string>
+</resources>
